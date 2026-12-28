@@ -33,11 +33,24 @@ We write for engineers. Our SDKs are built native C/C++ first, with language wra
 
 For both SlyWorks for Java and SlyPcap for Java, Java 25 LTS is the minimum for commercial support. Both are backward-compatible to Java 22.
 
+## Open source, with commercial terms when you need them
+
+SlyWorks, SlyPcap and the protocol packs are open source under the **[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)**. Use them, modify them and ship them, including in commercial products, free of charge. There are no license keys and no activation.
+
+When your business runs on them in production, a **Sly Technologies Commercial License** adds:
+
+- Technical support and maintenance, with response targets that scale by tier
+- Commercial license terms alongside Apache 2.0
+- Included developer hours with our engineering team
+- OEM terms for building the SDKs into products you deliver to your own customers
+
+It's the same code, with nothing locked away. Commercial licenses come in **Standard**, **Pro** and **Enterprise** tiers, sized to your organization. [Contact us](mailto:info@slytechs.com) for a quote.
+
 ## Get started
 
 1. Visit **[slytechs.com](https://slytechs.com)** for product information and documentation.
 2. Choose the SDK that fits your work: SlyWorks for multi-backend capture and protocol processing, or SlyPcap for a libpcap/Npcap wrapper.
-3. Questions, evaluations or commercial support: [email protected](mailto:info@slytechs.com).
+3. Community questions go to GitHub Issues on each project. For evaluations, commercial licenses or support, write to [email protected](mailto:info@slytechs.com).
 
 ---
 
