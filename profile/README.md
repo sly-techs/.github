@@ -1,15 +1,8 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="sly-logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="sly-logo-light.svg">
-    <img alt="Sly Technologies" src="sly-logo-light.svg" width="300">
-  </picture>
-</p>
-
-<h1 align="center">Sly Technologies</h1>
-
-<p align="center"><b>High-performance packet capture and network analytics.</b><br>
-SDKs for developers who build on network traffic.</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg">
+  <img alt="Sly Technologies: high-performance packet capture and network analytics" src="banner-light.svg" width="100%">
+</picture>
 
 ---
 
