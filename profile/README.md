@@ -22,12 +22,16 @@ We write for engineers. Our SDKs are built native C/C++ first, with language wra
 - A shared native C/C++ core, with wrappers for Java, Python and Rust. The name is the same in every language: SlyWorks for Java, SlyWorks for Python and SlyWorks for Rust.
 - **Protocol packs** that add protocol decoding on top of SlyWorks.
 
+👉 **[slyworks-examples](https://github.com/sly-techs/slyworks-examples)**: sample code to get you capturing with SlyWorks.
+
 ### SlyPcap
 
 **SlyPcap** is a libpcap/Npcap wrapper. It succeeds jNetPcap, the legacy line.
 
 - A focused API for applications that capture through libpcap or Npcap.
 - The Java wrapper is SlyPcap for Java.
+
+👉 **[slypcap-examples](https://github.com/sly-techs/slypcap-examples)**: sample code to get you capturing with SlyPcap.
 
 ### Java support
 
@@ -48,14 +52,15 @@ It's the same code, with nothing locked away. Commercial licenses come in **Stan
 
 ## Get started
 
-1. Visit **[slytechs.com](https://slytechs.com)** for product information and documentation.
+1. Read the documentation at **[docs.slytechs.com](https://docs.slytechs.com)**.
 2. Choose the SDK that fits your work: SlyWorks for multi-backend capture and protocol processing, or SlyPcap for a libpcap/Npcap wrapper.
-3. Community questions go to GitHub Issues on each project. For evaluations, commercial licenses or support, write to [email protected](mailto:info@slytechs.com).
+3. Clone the examples: [slyworks-examples](https://github.com/sly-techs/slyworks-examples) or [slypcap-examples](https://github.com/sly-techs/slypcap-examples).
+4. Community questions go to GitHub Issues on each project. For evaluations, commercial licenses or support, write to [email protected](mailto:info@slytechs.com).
 
 ---
 
 <p align="center">
-<a href="https://slytechs.com">slytechs.com</a> &nbsp;·&nbsp; <a href="mailto:info@slytechs.com">info@slytechs.com</a>
+<a href="https://slytechs.com">slytechs.com</a> &nbsp;·&nbsp; <a href="https://docs.slytechs.com">docs.slytechs.com</a> &nbsp;·&nbsp; <a href="mailto:info@slytechs.com">info@slytechs.com</a>
 </p>
 
 <sub>
